@@ -31,6 +31,10 @@
 * ##### Implemented image animated visuals to occur to sync to audio beat
 * ##### Currently in progress RTC webcam-streaming
 
+### <u>PNG
+
+### <u>SVG
+
 ### <u>SERVER
 
 * ##### ExpressJS framework used due to its flexibility in backend design, control flow in middle ware, and a large supportive community
@@ -63,6 +67,8 @@
     * ###### Chat room history loading server side, new messages sent on client-side
     * ###### Image and audio content loading to fill the main page content, and new content requested on scrolling down
     * ###### Profile page rendering from server, other widgets to trigger chat/webcam occurring on client-side
+
+### <u>DEPTH
 
 
 
