@@ -39,7 +39,7 @@
 * ##### Strong backend structure and middle ware control flow created using an MVP pattern. Connected routes and models created for necessary pages to stem from main server page.
 * ##### Well-versed understanding and usage of asynchronous callbacks and query handling, with respect to correctly handling multiple SQL queries per function.
 * ##### Responsive to Ajax queries with JSON data and error status responses.
-* ##### Basic (in-progress) authentication levels implemented for login and website visitors, currently using simply a user information database check. Will soon implement a more secure password validation system.
+* ##### Basic (in-progress) authentication levels implemented for login and website visitors, currently using simply a user information database check (this is not active in the current preliminary code). Will soon implement a more secure password validation system.
 * ##### Using cookies to retain active user information and minimalise request data needed from the client side.
 * ##### File upload/local storage and retrieval handling. 
 * ##### Web-socket based chat system in progress.
