@@ -61,10 +61,10 @@ Welcome to the WebTech wiki!
 
 * #### Server-side loading;
 
-* Planning to use both server-side and client-side rendering for all pages with EJS templates, due to its simplicity & resemblance to html, and its compatibility ExpressJS. We intend to render the main content on the server and use client-side rendering for other small events/requests on the page.
-    * Chat room history loading server side, new messages sent on client-side
-    * Image and audio content loading to fill the main page content, and new content requested on scrolling down
-* Web-socket chat & RTC webcam streaming system in progress.
+* ##### Planning to use both server-side and client-side rendering for all pages with EJS templates, due to its simplicity & resemblance to html, and its compatibility ExpressJS. We intend to render the main content on the server and use client-side rendering for other small events/requests on the page.
+    * ##### Chat room history loading server side, new messages sent on client-side
+    * ##### Image and audio content loading to fill the main page content, and new content requested on scrolling down
+* ##### Web-socket chat & RTC webcam streaming system in progress.
 
 
 
