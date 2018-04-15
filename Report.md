@@ -55,7 +55,7 @@ Welcome to the WebTech wiki!
 ## DYNAMIC PAGES
 
 * #### Client-side loading:
-##### Currently, almost all functioning dynamic page content is performed through ajax requests. Request data is read and data retrieval occurs from the server using SQL to either send JSON data or file urls. The client-side fills the page with the data as necessary. This involves:
+* ##### Currently, almost all functioning dynamic page content is performed through ajax requests. Request data is read and data retrieval occurs from the server using SQL to either send JSON data or file urls. The client-side fills the page with the data as necessary. This involves:
      * ##### Audio and image file loading, using local storage file paths stored in SQL
      * ##### User profile data loading, using cookies
 
