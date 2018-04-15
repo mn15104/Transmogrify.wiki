@@ -13,7 +13,7 @@
 * ##### Essential CSS skills in optimal positioning and sizing, e.g 
      * ######   margins & paddings, centering, 
      * ######   various display types, e.g display flex and flex-flow:row wrap to create a fitted gallery with varying sized images.
-* ##### A vast number of transition/transform animations implemented; e.g 
+* ##### A vast number of transition/transform animations implemented, e.g 
      * ######   translate, rotation and scaling;
      * ######   opacity, color and gradient transitions 
      * ######   3D transforms to create cube-rotations and image flipping
