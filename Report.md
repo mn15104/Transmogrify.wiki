@@ -1,10 +1,10 @@
 
 ### <u>HTML
-* ##### 6 main pages created, using a vast range of elements and well designed nested structures, as well as a solid website structure in place between these pages.
-* ##### Embedded html used - we use a single html page, our top and side navigation bar, as a frame and load into the pages of our website to avoid excessive repetition of html.
+* ##### 6 main pages created, using a vast range of elements and logically designed nested structures, as well as a solid website structure in place between these pages.
+* ##### Embedded html used - we use our top and side navigation bar as a frame and load into an element content of our website, to avoid excessive repetition of html.
 * ##### Inputs which allow for text, hidden password text, and file uploads
 * ##### Forms used for account creation/login
-* ##### Audio elements to play music
+* ##### Audio elements to control music
 * ##### Currently in-progress using video and canvas elements for webcam streaming.
 
 ### <u>CSS
