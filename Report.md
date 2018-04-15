@@ -12,15 +12,15 @@ Welcome to the WebTech wiki!
 * #### Dynamic resizing for different resolutions put in place for most pages (in-progress) using max & min width/heights.
 * #### Essential CSS skills in selectors, i.e single & multiple element and class selectors and parent to child element selectors, and events such as hover and before & after.
 * #### Essential CSS skills in optimal positioning and sizing, e.g 
-- margins & paddings, centering, 
-- various display types, e.g display flex and flex-flow:row wrap to create a fitted gallery with varying sized images.
-#### Transition and transform animations implemented; e.g 
-- translate, rotation and scaling;
-- opacity, color and gradient transitions 
-- 3D transforms to create cube-rotations and image flipping
-- complex transformations to create 
-#### Attractive and conservative color scheme in place, using gradients, image filters, 
-#### Basic aesthetic properties such as borders, box shadows, border radius.
+#####   - margins & paddings, centering, 
+#####   - various display types, e.g display flex and flex-flow:row wrap to create a fitted gallery with varying sized images.
+* #### Transition and transform animations implemented; e.g 
+#####   - translate, rotation and scaling;
+#####   - opacity, color and gradient transitions 
+#####   - 3D transforms to create cube-rotations and image flipping
+#####   - complex transformations to create 
+* #### Attractive and conservative color scheme in place, using gradients, image filters, 
+* #### Basic aesthetic properties such as borders, box shadows, border radius.
 
 
 
