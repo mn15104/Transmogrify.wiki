@@ -55,12 +55,12 @@ Welcome to the WebTech wiki!
 ### DYNAMIC PAGES
 
 * ##### Client-side loading:
-* ###### Currently, almost all functioning dynamic page content is performed through ajax requests. Request data is read and data retrieval occurs from the server using SQL to either send JSON data or file urls. The client-side fills the page with the data as necessary. This involves:
+* ##### Currently, almost all functioning dynamic page content is performed through ajax requests. Request data is read and data retrieval occurs from the server using SQL to either send JSON data or file urls. The client-side fills the page with the data as necessary. This involves:
      * ###### Audio and image file loading, using local storage file paths stored in SQL
      * ###### User profile data loading, using cookies
 
-* ##### Server-side loading:
-* ###### Planning to use both server-side and client-side rendering for all pages with EJS templates, due to its simplicity & resemblance to html, and its compatibility ExpressJS. We intend to render the main content on the server and use client-side rendering for other small events/requests on the page.
+* ##### <u>Server-side loading\u>:
+* ##### Planning to use both server-side and client-side rendering for all pages with EJS templates, due to its simplicity & resemblance to html, and its compatibility ExpressJS. We intend to render the main content on the server and use client-side rendering for other small events/requests on the page.
     * ###### Chat room history loading server side, new messages sent on client-side
     * ###### Image and audio content loading to fill the main page content, and new content requested on scrolling down
 * ##### Web-socket chat & RTC webcam streaming system in progress.
