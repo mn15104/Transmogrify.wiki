@@ -32,6 +32,30 @@ Welcome to the WebTech wiki!
 * #### Implemented image animated visuals to occur to sync to audio beat
 * #### Currently in progress RTC webcam-streaming
 
+## SERVER
+
+* #### Using ExpressJS framework due to its flexibility in design, control flow in middle ware, and a large supportive community
+* #### Strong backend structure and middle ware control flow created using an MVP pattern. Connected routes and models created for (almost) every page to stem from main server page.
+* #### A well structured SQLite database, currently with 6 tables using primary and foreign keys, and non-repetitive data for a coherent interconnection between them.
+* #### Well-versed knowledge and usage of asynchronous callbacks and query handling, with respect to correctly handling multiple SQL queries per function, and status responses.
+* #### Responsive to Ajax queries with stringified JSON objects
+* #### Basic (in-progress) authentication levels implemented for login and website visitors, currently using simply a user information database check and cookies to retain active users. Will soon implement a more secure password validation system.
+* #### File upload and retrieval handling, through storing file in local storage and fetching/inserting data with location into SQL table
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
