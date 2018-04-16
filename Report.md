@@ -1,4 +1,4 @@
-mn15104
+**mn15104**
 
 
 Our website is a social procedurally generated music platform that allows users to upload images which will be converted into music using the image as 'inspiration' for the created audio. These pairs of image and audio can then be shared with the website doubling as a social space.
