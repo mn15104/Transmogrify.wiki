@@ -1,17 +1,17 @@
-Our website is an online procedurally generated music platform that allows users to upload images which will be converted into music using the image as 'inspiration' for the created audio.
+Our website is a social procedurally generated music platform that allows users to upload images which will be converted into music using the image as 'inspiration' for the created audio. These pairs of image and audio can then be shared with the website doubling as a social space.
 ### <u>HTML
 * ##### 5 pages reasonably functional, using a vast range of elements and logically designed nested structures, as well as an robust underlying website structure between these pages.
 * ##### Embedded html used - we use our top and side navigation bar as a frame and load into an element content of our website, to avoid excessive repetition of html. ('sidepanel.html')
 * ##### Inputs which allow for text, hidden password text, and file uploads ('login.html')
 * ##### Forms used for account creation/login ('login.html')
-* ##### Audio player elements used to control music which is loaded as a html file and embedded. ('explore.html')
+* ##### Audio player elements used to control music which is loaded as an html file and embedded. ('explore.html')
 * ##### Currently in-progress using video and canvas elements for webcam streaming. 
 
 ### <u>CSS
 * ##### Dynamic resizing for different resolutions put in place for most pages hopefully, (in-progress) using max & min width/heights. We frequently use a website resolution size checker to ensure consistent presentation.
 * ##### Essential CSS skills in selectors, i.e single & multiple element and class selectors and parent to child element selectors, and events such as hover and before & after.
 * ##### Essential CSS skills in positioning and sizing, e.g 
-     * ######   margins & paddings, centering, 
+     * ######   margins & paddings, centering, z-indexing, 
      * ######   various display types, e.g display flex and flex-flow:row wrap to create a fitted gallery with varying sized images.
 * ##### A vast number of transition/transform animations implemented, e.g 
      * ######   translate, rotation and scaling;
@@ -28,10 +28,17 @@ Our website is an online procedurally generated music platform that allows users
 * ##### External script function calling for controlling the audio player state (explore.js, audio_wave.js)
 * ##### Using Ajax to send data e.g forms, image uploads, and data retrieval from server to fill page content (myprofile.js)
 * ##### Currently in progress RTC webcam-streaming set up
+* ##### Using JS to do extensive image processing using the canvas element on the uploaded images to extract set of unique features (create.js)
+* ##### Using JS to write a custom music creation algorithm used with the package WebAudioFont (create.js)
 
 ### <u>PNG
+* ##### Extensive use of image processing using accurate pixel by pixel techniques to gain in depth colour information
+* ##### Plan to use convolution techniques to allow more sophisticated edge detection from images
+* ##### Use of in built filters to display images to users
 
 ### <u>SVG
+
+* ##### Have used inkscape and have intermediate understanding of tools used, but needs more work to find suitable places for SVG images in the website (logo, conversion animations, more custom backgrounds)
 
 ### <u>SERVER
 
