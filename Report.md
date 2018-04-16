@@ -1,4 +1,9 @@
 Our website is a social procedurally generated music platform that allows users to upload images which will be converted into music using the image as 'inspiration' for the created audio. These pairs of image and audio can then be shared with the website doubling as a social space.
+
+localhost:3000    will simply take you to an (incomplete) introduction page, giving you the option to login/create account, or take you straight to the main page
+
+localhost:3000/sidepanel   will take you to the main page
+
 ### <u>HTML - A
 * ##### 5 pages reasonably functional, using a vast range of elements and logically designed nested structures, as well as an robust underlying website structure between these pages.
 * ##### Embedded html used - we use our top and side navigation bar as a frame and load into an element content of our website, to avoid excessive repetition of html. ('sidepanel.html')
