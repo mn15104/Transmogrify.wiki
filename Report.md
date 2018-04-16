@@ -1,6 +1,6 @@
-
+Our website is an online procedurally generated music platform that allows users to upload images which will be converted into music using the image as 'inspiration' for the created audio.
 ### <u>HTML
-* ##### 5 pages decently functional, using a vast range of elements and logically designed nested structures. as well as a solid website structure in place between these pages.
+* ##### 5 pages reasonably functional, using a vast range of elements and logically designed nested structures, as well as an robust underlying website structure between these pages.
 * ##### Embedded html used - we use our top and side navigation bar as a frame and load into an element content of our website, to avoid excessive repetition of html. ('sidepanel.html')
 * ##### Inputs which allow for text, hidden password text, and file uploads ('login.html')
 * ##### Forms used for account creation/login ('login.html')
