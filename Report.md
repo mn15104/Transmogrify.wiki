@@ -44,7 +44,7 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Plan to use convolution techniques to allow more sophisticated edge detection from images
 * ##### Use of in built filters to display images to users
 
-### <u>SVG
+### <u>SVG - X
 
 * ##### Have used inkscape and have intermediate understanding of tools used, but needs more work to find suitable places for SVG images in the website (logo, conversion animations, more custom backgrounds)
 
