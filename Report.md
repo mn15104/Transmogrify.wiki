@@ -71,12 +71,6 @@ Our website is a social procedurally generated music platform that allows users 
     * ###### Image and audio content loading to fill the main page content, and new content requested on scrolling down
     * ###### Profile page rendering from server, other widgets to trigger chat/webcam occurring on client-side
 
-### <u>DEPTH
-
-
-
-
-
 
 
 
