@@ -33,7 +33,8 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Jquery event invoked animations e.g fading, transitions, transforms and animated color gradients
 * ##### Incorporating toggleClass() with CSS selectors to invoke animations or transitions
 * ##### Loading and emptying embedded HTML pages upon new link clicked, using smooth page animated transitions
-* ##### Created a functioning audio player system handling alternating between pages/other audio players (explore.js), with image animated visuals synchronized to audio beat.
+* ##### Created a functioning audio player system handling alternating between pages/other audio players (explore.js)
+* ##### Created animated visuals on images, synchronized to audio beat.
 * ##### External script function calling for controlling the audio player state (explore.js, audio_wave.js)
 * ##### Using Ajax to send data e.g forms, image uploads, and data retrieval from server to fill page content (myprofile.js)
 * ##### Currently in progress RTC webcam-streaming set up
