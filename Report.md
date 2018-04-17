@@ -39,7 +39,7 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Using Ajax to send data e.g forms, image uploads, and data retrieval from server to fill page content (myprofile.js)
 * ##### Currently in progress RTC webcam-streaming set up
 * ##### Using JS to do extensive image processing using the canvas element on the uploaded images to extract set of unique features (create.js)
-* ##### Using JS to write a custom music creation algorithm used with the package WebAudioFont (create.js)
+* ##### Using JS to write a custom music creation algorithm used with the package WebAudioFont (Currently very WIP!) (create.js)
 
 ### <u>PNG - B
 * ##### Extensive use of image processing using accurate pixel by pixel techniques to gain in depth colour information
