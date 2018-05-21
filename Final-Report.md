@@ -95,7 +95,3 @@ Our website is a social procedurally generated music platform that allows users 
 
 
 
-
-
-
-
