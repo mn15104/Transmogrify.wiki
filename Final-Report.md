@@ -13,14 +13,13 @@ Our website is a social procedurally generated music platform that allows users 
 
 ### <u>HTML - A
 * ##### 8 pages functional, using a vast range of elements and logically designed nested structures, as well as an robust underlying website structure between these pages.
-* ##### Embedded html used - we use our top and side navigation bar as a frame and load into an element content of our website, to avoid excessive repetition of html. ('sidepanel.html')
+* ##### Embedded html used heavily - we use our top and side navigation bar as a frame and load into an element content of our website, to avoid excessive repetition of html. This is also seen in viewing other user's profile page, where the chat-box as been embedded.
 * ##### Inputs which allow for text, hidden password text, and file uploads ('login.html')
 * ##### Forms used for account creation/login ('login.html')
 * ##### Audio player elements used to control music which is loaded as an html file and embedded. ('explore.html')
-* ##### Currently in-progress using video and canvas elements for webcam streaming. 
 
 ### <u>CSS - A
-* ##### Dynamic resizing for different resolutions put in place for most pages hopefully, (in-progress) using max & min width/heights. We frequently use a website resolution size checker to ensure consistent presentation.
+* ##### Dynamic resizing for different resolutions put in place for most pages hopefully, using max & min width/heights. We frequently use a website resolution size checker to ensure consistent presentation.
 * ##### Essential CSS skills in selectors, i.e single & multiple element and class selectors and parent to child element selectors, and events such as hover and before & after.
 * ##### Essential CSS skills in positioning and sizing, e.g 
      * ######   margins & paddings, centering, z-indexing, 
@@ -37,7 +36,8 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Incorporating toggleClass() with CSS selectors to invoke animations or transitions
 * ##### Loading and emptying embedded HTML pages upon new link clicked, using smooth page animated transitions
 * ##### Created a functioning audio player system handling alternating between pages/other audio players 
-* ##### Created animated visuals on images, synchronized to audio beat.
+* ##### Created animated visuals on images, synchronized to audio beat. This 
+* ##### Generated particle graphics inside canvas, where lines are rendered between close enough particles and coloured accordingly to their position.
 * ##### External script function calling for controlling the audio player state (explore.js, audio_wave.js)
 * ##### Using Ajax to send data e.g forms, image uploads, and data retrieval from server to fill page content 
 * ##### Currently in progress RTC webcam-streaming set up
