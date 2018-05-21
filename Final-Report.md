@@ -1,6 +1,9 @@
 **mn15104** 
 **jc15311**
 
+Note: Our website's full functionality heavily relies on you being logged in. You can either create your own account and then log in, or use this information to log in:
+Email: 'minnigayuen@hotmail.co.uk'
+Password: 'm'
 
 Our website is a social procedurally generated music platform that allows users to upload images which will be converted into music using the image as 'inspiration' for the created audio. These pairs of image and audio can then be shared with the website doubling as a social space.
 
