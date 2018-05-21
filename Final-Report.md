@@ -48,13 +48,13 @@ Our website is a social procedurally generated music platform that allows users 
 
 ### <u>SERVER - B
 
-* ##### ExpressJS framework used due to its flexibility in backend design, control flow in middle ware, and a large supportive community
-* ##### Strong backend structure and middle ware control flow created using an MVP pattern. Connected routes and models created for necessary pages to stem from main server page.
-* ##### Well-versed understanding and usage of asynchronous callbacks and query handling, with respect to correctly handling multiple SQL queries per function.
-* ##### Responsive to Ajax queries with JSON data and error status responses.
-* ##### Basic (in-progress) authentication levels implemented for login and website visitors, currently using simply a user information database check (this is not active in the current preliminary code). Will soon implement a more secure password validation system.
-* ##### Using cookies to retain active user information and minimalise request data needed from the client side.
-* ##### File upload/local storage and retrieval handling. 
+* ##### Using ExpressJS framework used due to its flexibility in backend design, control flow in middle ware, and a large supportive community.
+* ##### Logical and well implemented backend using Express's middleware control flow to architect an MVP pattern. Routers created for each page; requests from the entry point are passed through the prior middleware functions of app.js towards these.
+* ##### Proficient understanding and usage of asynchronous callbacks and query handling, with respect to debugging and well handled occurrences of multiple SQL queries per function whilst avoiding callback hell.
+* ##### Numerous usages of HTTP/Ajax query handling w.r.t GET and POST requests, with consistently named JSON responses. I.e. handling uploading and sending image and audio data, creating accounts and logins, and updating profile information.
+* ##### Authentication levels implemented for login and website visitors. This takes advantage of cookie sessions to verify a user is logged in, and forces redirecting if not. User logins are verified from comparison of database values, and all SQL queries are protected against SQL injections through preparing queries before running to force variables to act as inputs. SHA-512 salt and hashing is applied on all passwords created, storing only hashes and the corresponding salt in the user's data.
+* ##### Cookies are used vastly to retain active user information and reduce request data from the client side.
+* ##### File uploads are handled using local storage to hold them, and retrieval data is stored in the database.
 * ##### Web-socket based chat system in progress.
 
 ### <u>DATABASE - A/B
