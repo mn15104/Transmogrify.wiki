@@ -40,14 +40,18 @@ Our website is a social procedurally generated music platform that allows users 
      * ######   A increasingly complex chord progression, which is created through a loop until it reaches an optimal progression that follows the harmony of the major pentatonic scale. This is all dictated by the colour and symmetry of the image, the key of the scale is based on the mood given by the image's average colour.
      * ###### The motif and top melody line then vary based on the given chord progression with intervals between these notes based on the range of colour seen in the image, so that the more the image varies, the more the notes vary.
 
-### <u>PNG - B
+### <u>PNG - A 
 * ##### Extensive use of image processing using accurate pixel by pixel techniques to gain in depth colour information
-* ##### Plan to use convolution techniques to allow more sophisticated edge detection from images
+* ##### Scaling images down to reduce computation time
+* ##### Creative methods of colour binning to detect image symmetry
 * ##### Use of in built filters to display images to users
 
-### <u>SVG - X
+### <u>SVG - A
+* ##### Have used Inkscape to design an number of images notably the logo seen at the top of our website and in the create page
+* ##### Used a variety of techniques including: grouping, transform, gradient fillers, mesh tools, object to path conversions, opacity gradients, use of multiple layering, bezier and shape tools and the use of union/difference to combine paths.
+* ##### Used blurring, node editing and bezier handles to create an svg version of a painting
+* ##### Originally used the open source SVG information directly in the html document so that animation could alter the specific information in the vector image, although this was later removed when the style of the website changed (these can be found in the images folder)
 
-* ##### Have used inkscape and have intermediate understanding of tools used, but needs more work to find suitable places for SVG images in the website (logo, conversion animations, more custom backgrounds)
 
 ### <u>SERVER - B
 
