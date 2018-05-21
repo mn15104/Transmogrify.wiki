@@ -39,7 +39,7 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Using Ajax to send data e.g forms, image uploads, and data retrieval from server to fill page content (myprofile.js)
 * ##### Currently in progress RTC webcam-streaming set up
 * ##### Using JS to do extensive image processing using the canvas element on the uploaded images to extract set of unique features (create.js)
-* ##### Using JS to write a custom music creation algorithm used with the package WebAudioFont. It creates an 8 note motif based on the symmetry and mood/colour of the image, which is played over an increasingly complex chord progression which is defined by the colour of the image (create.js)
+* ##### Using JS to write a custom music creation algorithm used with the package WebAudioFont. It creates an 8 note motif based on the symmetry and mood/colour of the image. By first choosing 4 notes from a scale, and then choosing the last 4 based on the intervals and harmony of the previous notes to a varying degree (based on image symmetry). This motif is played over an increasingly complex chord progression which is defined by the colour of the image, and contains only harmonic major intervals (It will iterate until such a chord progression is created). (create.js)
 
 ### <u>PNG - A 
 * ##### Extensive use of image processing using accurate pixel by pixel techniques to gain in depth colour information
@@ -48,8 +48,9 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Use of in built filters to display images to users
 
 ### <u>SVG - A
-* ##### Have used inkscape to design an number of images notably the logo seen at the top of our website
-* ##### Used a variety of grouping, transform, gradient fillers, mesh tools, object to path conversions, opacity gradients, use of multiple layering, bezier and shape tools and the use of union/difference to combine paths.
+* ##### Have used Inkscape to design an number of images notably the logo seen at the top of our website and in the create page
+* ##### Used a variety of techniques including: grouping, transform, gradient fillers, mesh tools, object to path conversions, opacity gradients, use of multiple layering, bezier and shape tools and the use of union/difference to combine paths.
+* ##### Used blurring, node editing and bezier handles to create an svg version of a famous painting
 * ##### Originally used the open source SVG information directly in the html document so that animation could alter the specific information in the vector image (seen in the images folder), although this was later removed when the stlye of the website changed
 
 ### <u>SERVER - B
