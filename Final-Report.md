@@ -63,28 +63,29 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Cookies are used vastly to retain active user information and reduce request data required from the client side.
 * ##### File uploads are handled using local storage to hold them, and retrieval data is stored in the database.
 * ##### A web-socket based chat system has been designed and implemented using consistent message data between the back and frontend, involving an initial handshake procedure upon connection. A queue and client storage in the form of arrays, is used and maintained. Offline messages are also handled, as all messages are inserted into the chat database.
-* ##### Synchronous modules 'async' and 'promises' are used when optimal, during complex/branching simultaneous SQL queries such as for loops. 
 
 ### <u>DATABASE - A/B
 
-* ##### Coherent and logically designed SQLite database structure of 6 tables. A separate model.js file is used as a means of maintaining tables organisation, reducing imports, and allowing straightforward structure modification. 
-* ##### Restraints such as unique, primary and foreign keys are used, whilst ensuring non-repetitive columns between tables. A core column shared between most tables is 'user_id' which allows for a straightforward lookup when many-to-one relations are unavailable between tables. 
+* ##### Coherent and logically designed SQLite database structure of 6 tables. A separate module file is used as a means of maintaining table organisation, reducing imports, and allowing straightforward modification of its structure. 
+* ##### Well-versed understanding of optimal table structure/restraints for the job. Restraints such as unique, primary and foreign keys are used, whilst ensuring no redundant columns exist between tables. A core column shared between most tables is 'user_id' which allows for a straightforward lookup when many-to-one relations are unavailable between tables. 
 * ##### All SQL columns are consistently formatted/named, and resemble JSON variables in both server and client messages to ensure coherent data throughout requests & responses.
 * ##### Image and Audio upload table use foreign keys to each other to ensure a pair relationship between files. File uploads are detected using module 'formidable', and are stored locally. The retrieval data is inserted into the database.
 * ##### Chat system is designed to be minimalistic as possible, consisting of two tables. The first table stores unique pairings of user ids if any previous messages exist, with a unique chat id being created for each new pairing. The second table stores all message data with an associated chat id, such that querying the chat id from two users can be used to query their message history.
+* ##### During occurrences of complex/branching simultaneous SQL queries, synchronous modules 'async' and 'promises' are used to prevent busy SQL errors, and to reduce the complexity of callback process that would be required.
+
 
 ### <u>DYNAMIC PAGES - B
 
 ##### <u>Client-side loading:
-* ##### Currently, almost all functioning dynamic page content is performed through ajax requests. Request data is read and data retrieval occurs from the server using SQL to either send JSON data or file urls. The client-side fills the page with the data as necessary. This involves:
-     * ###### Audio and image file loading, using local storage file paths stored in SQL
-     * ###### User profile data loading, using cookies
+     * ######  Dynamic page content is performed through Ajax requests. Request data is used to invoke data retrieval from the server, using SQL to either send JSON data or file URLs. The client-side uses this to fill page contents as necessary. 
+     * ###### The above is seen during loading of all Audio and Image files; this has been made relatively inexpensive such that we are only required to pass the image URLs and audio variables needed to generate the corresponding sound, as opposed to sending whole files. 
+
 
 ##### <u>Server-side loading: 
-* ##### Not yet implemented, but planning to use both server-side and client-side rendering for all pages with EJS templates, due to its simplicity & resemblance to html, and its compatibility ExpressJS. We intend to render the main content on the server and use client-side rendering for other small events/requests on the page.
-    * ###### Chat room history loading server side, new messages sent on client-side
+* ##### Server side rendering is performed using EJS templates, due to its simplicity & resemblance to html, and its compatibility ExpressJS. This has been performed to the main content on the server.
+    * ###### User profile chat history is rendered on the server side, whilst any new messages after viewing a profile is sent via websockets and is client-side loaded into the chat.
     * ###### Image and audio content loading to fill the main page content, and new content requested on scrolling down
-    * ###### Profile page rendering from server, other widgets to trigger chat/webcam occurring on client-side
+    * ###### All profile page information is rendered from the server upon the GET request.
 
 Due to our website being a visual/auditory experience, we chose to forgo accessibility features as they were not suitable for our website's intended purpose.
 
