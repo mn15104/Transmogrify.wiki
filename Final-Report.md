@@ -86,7 +86,7 @@ Our website is a social procedurally generated music platform that allows users 
     * ###### Image and audio content loading to fill the main page content, and new content requested on scrolling down
     * ###### Profile page rendering from server, other widgets to trigger chat/webcam occurring on client-side
 
-
+Due to our website being a visual/auditory experience, we chose to forgo accessibility features as they were not suitable for our website's intended purpose.
 
 
 
