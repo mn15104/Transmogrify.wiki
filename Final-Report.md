@@ -35,7 +35,10 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Using Ajax to send data e.g forms, image uploads, and data retrieval from server to fill page content (myprofile.js)
 * ##### Currently in progress RTC webcam-streaming set up
 * ##### Using JS to do extensive image processing using the canvas element on the uploaded images to extract set of unique features (create.js)
-* ##### Using JS to write a custom music creation algorithm used with the package WebAudioFont (Currently very WIP!) (create.js)
+* ##### Using JS to write a custom music creation algorithm used with the package WebAudioFont: (create.js)
+     * ######   8 note motif, with the first 4 notes created from the colour of the images, and the next 4 based on the previous note intervals and harmonies, the extent to which is dictated by the symmetry of the image.
+     * ######   A increasingly complex chord progression, which is created through a loop until it reaches an optimal progression that follows the harmony of the major pentatonic scale. This is all dictated by the colour and symmetry of the image, the key of the scale is based on the mood given by the image's average colour.
+     * ###### The motif and top melody line then vary based on the given chord progression with intervals between these notes based on the range of colour seen in the image, so that the more the image varies, the more the notes vary.
 
 ### <u>PNG - B
 * ##### Extensive use of image processing using accurate pixel by pixel techniques to gain in depth colour information
