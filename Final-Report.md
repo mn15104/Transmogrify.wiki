@@ -49,7 +49,7 @@ Our website is a social procedurally generated music platform that allows users 
 ### <u>SVG - A
 * ##### Have used Inkscape to design an number of images notably the logo seen at the top of our website and in the create page
 * ##### Used a variety of techniques including: grouping, transform, gradient fillers, mesh tools, object to path conversions, opacity gradients, use of multiple layering, bezier and shape tools and the use of union/difference to combine paths.
-* ##### Used blurring, node editing and bezier handles to create an svg version of a painting
+* ##### Also used techniques of blurring, node editing and bezier handles, line tapering and path effect editing to create an svg version of the mona lisa
 * ##### Originally used the open source SVG information directly in the html document so that animation could alter the specific information in the vector image, although this was later removed when the style of the website changed (these can be found in the images folder)
 
 
