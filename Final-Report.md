@@ -1,7 +1,7 @@
 **mn15104** 
 **jc15311**
 
-###Note: Our website's full functionality heavily relies on you being logged in. You can either create your own account and then log in, or use this information to log in:
+### Note: Our website's full functionality heavily relies on you being logged in. You can either create your own account and then log in, or use this information to log in:
 
 ##### Email: 'minnigayuen@hotmail.co.uk'
 
