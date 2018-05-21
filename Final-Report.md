@@ -55,14 +55,16 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Authentication levels implemented for login and website visitors. This takes advantage of cookie sessions to verify a user is logged in, and forces redirecting if not. User logins are verified from comparison of database values, and all SQL queries are protected against SQL injections through preparing queries before running to force variables to act as inputs. SHA-512 salt and hashing is applied on all passwords created, storing only hashes and the corresponding salt in the user's data.
 * ##### Cookies are used vastly to retain active user information and reduce request data from the client side.
 * ##### File uploads are handled using local storage to hold them, and retrieval data is stored in the database.
-* ##### Web-socket based chat system in progress.
+* ##### A web-socket based chat system has been designed and implemented using consistent message data between the back and frontend, involving an initial handshake procedure upon connection. A queue and client storage in the form of arrays, is used and maintained. Offline messages are also handled, as all messages are inserted into the chat database.
+* ##### Synchronous modules 'async' and 'promises' are used when optimal, during complex/branching simultaneous SQL queries such as for loops. 
 
 ### <u>DATABASE - A/B
 
-* ##### Coherent and flexible SQLite database structure, currently with 6 tables utilising unique, primary and foreign keys, and non-repetitive columns between tables for a coherent relation. A core column shared between most tables is 'user_id' which allows for a straightforward lookup when many-to-one relations are unavailable between tables. (sql.model.js)
-* ##### We aim for consistently formatted/named SQL columns to resemble JSON variables in server requests. 
-* ##### Image upload table and Audio upload table using foreign keys to each other, to ensure a unique a pair relationship between files. Files are stored locally with file path inserted into the database.
-* ##### Chat system designed and minimalistic; a relation consisting of each user id related to a table storing its previously created chat ids and other users ids as a unique key pair. The other user's id can be queried from the table to reveal a chat room id, which can be used to query a table of messages.
+* ##### Coherent and logically designed SQLite database structure of 6 tables. Restraints such as unique, primary and foreign keys are used, whilst ensuring non-repetitive columns between tables. A core column shared between most tables is 'user_id' which allows for a straightforward lookup when many-to-one relations are unavailable between tables. 
+* ##### Consistently formatted/named SQL columns which resemble JSON variables in both server and client messages. 
+* ##### Image and Audio upload table using foreign keys to each other, to ensure a pair relationship between files. Files are stored locally with retrieval data inserted into the database.
+* ##### Chat system designed to be minimalistic as possible, consisting of two tables. The first table stores unique pairings of user ids if any previous messages exist, with a unique chat id being created for each new pairing. The second table stores all message data with an associated chat id, such that querying the chat id from two users can be used to query their message history.
+* #####
 
 ### <u>DYNAMIC PAGES - B
 
