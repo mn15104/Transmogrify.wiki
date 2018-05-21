@@ -2,7 +2,6 @@
 * **jc15311**
 
 #### Note: Our website's full functionality heavily relies on you being logged in. 
-
 #### You can either 1) create your own account and then log in, or 2) use the following information to log in:
 
 ##### Email: 'minnigayuen@hotmail.co.uk'
