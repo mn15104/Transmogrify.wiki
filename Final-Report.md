@@ -94,7 +94,7 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### All profile page information, such as the profile image and description, is rendered from the server upon the GET request.
 * ##### Image and audio content loading to fill the main page content, and new content requested on scrolling down
 
-Due to our website being a visual/auditory experience, we chose to forgo accessibility features as they were not suitable for our website's intended purpose.
+Due to our website being a visual/auditory experience, we chose to forgo accessibility features unfortunately as they were not suitable for our website's intended purpose.
 
 
 
