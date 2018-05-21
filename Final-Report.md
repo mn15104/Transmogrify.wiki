@@ -53,18 +53,18 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Proficient understanding and usage of asynchronous callbacks and query handling, with respect to debugging and well handled occurrences of multiple SQL queries per function whilst avoiding callback hell.
 * ##### Numerous usages of HTTP/Ajax query handling w.r.t GET and POST requests, with consistently named JSON responses. I.e. handling uploading and sending image and audio data, creating accounts and logins, and updating profile information.
 * ##### Authentication levels implemented for login and website visitors. This takes advantage of cookie sessions to verify a user is logged in, and forces redirecting if not. User logins are verified from comparison of database values, and all SQL queries are protected against SQL injections through preparing queries before running to force variables to act as inputs. SHA-512 salt and hashing is applied on all passwords created, storing only hashes and the corresponding salt in the user's data.
-* ##### Cookies are used vastly to retain active user information and reduce request data from the client side.
+* ##### Cookies are used vastly to retain active user information and reduce request data required from the client side.
 * ##### File uploads are handled using local storage to hold them, and retrieval data is stored in the database.
 * ##### A web-socket based chat system has been designed and implemented using consistent message data between the back and frontend, involving an initial handshake procedure upon connection. A queue and client storage in the form of arrays, is used and maintained. Offline messages are also handled, as all messages are inserted into the chat database.
 * ##### Synchronous modules 'async' and 'promises' are used when optimal, during complex/branching simultaneous SQL queries such as for loops. 
 
 ### <u>DATABASE - A/B
 
-* ##### Coherent and logically designed SQLite database structure of 6 tables. Restraints such as unique, primary and foreign keys are used, whilst ensuring non-repetitive columns between tables. A core column shared between most tables is 'user_id' which allows for a straightforward lookup when many-to-one relations are unavailable between tables. 
-* ##### Consistently formatted/named SQL columns which resemble JSON variables in both server and client messages. 
-* ##### Image and Audio upload table using foreign keys to each other, to ensure a pair relationship between files. Files are stored locally with retrieval data inserted into the database.
-* ##### Chat system designed to be minimalistic as possible, consisting of two tables. The first table stores unique pairings of user ids if any previous messages exist, with a unique chat id being created for each new pairing. The second table stores all message data with an associated chat id, such that querying the chat id from two users can be used to query their message history.
-* #####
+* ##### Coherent and logically designed SQLite database structure of 6 tables. A separate model.js file is used as a means of maintaining tables organisation, reducing imports, and allowing straightforward structure modification. 
+* ##### Restraints such as unique, primary and foreign keys are used, whilst ensuring non-repetitive columns between tables. A core column shared between most tables is 'user_id' which allows for a straightforward lookup when many-to-one relations are unavailable between tables. 
+* ##### All SQL columns are consistently formatted/named, and resemble JSON variables in both server and client messages to ensure coherent data throughout requests & responses.
+* ##### Image and Audio upload table use foreign keys to each other to ensure a pair relationship between files. File uploads are detected using module 'formidable', and are stored locally. The retrieval data is inserted into the database.
+* ##### Chat system is designed to be minimalistic as possible, consisting of two tables. The first table stores unique pairings of user ids if any previous messages exist, with a unique chat id being created for each new pairing. The second table stores all message data with an associated chat id, such that querying the chat id from two users can be used to query their message history.
 
 ### <u>DYNAMIC PAGES - B
 
