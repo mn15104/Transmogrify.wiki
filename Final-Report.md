@@ -29,10 +29,10 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Jquery event invoked animations e.g fading, transitions, transforms and animated color gradients
 * ##### Incorporating toggleClass() with CSS selectors to invoke animations or transitions
 * ##### Loading and emptying embedded HTML pages upon new link clicked, using smooth page animated transitions
-* ##### Created a functioning audio player system handling alternating between pages/other audio players (explore.js)
+* ##### Created a functioning audio player system handling alternating between pages/other audio players 
 * ##### Created animated visuals on images, synchronized to audio beat.
 * ##### External script function calling for controlling the audio player state (explore.js, audio_wave.js)
-* ##### Using Ajax to send data e.g forms, image uploads, and data retrieval from server to fill page content (myprofile.js)
+* ##### Using Ajax to send data e.g forms, image uploads, and data retrieval from server to fill page content 
 * ##### Currently in progress RTC webcam-streaming set up
 * ##### Using JS to do extensive image processing using the canvas element on the uploaded images to extract set of unique features (create.js)
 * ##### Using JS to write a custom music creation algorithm used with the package WebAudioFont: (create.js)
@@ -53,7 +53,7 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Originally used the open source SVG information directly in the html document so that animation could alter the specific information in the vector image, although this was later removed when the style of the website changed (these can be found in the images folder)
 
 
-### <u>SERVER - B
+### <u>SERVER - A
 
 * ##### Using ExpressJS framework used due to its flexibility in backend design, control flow in middle ware, and a large supportive community.
 * ##### Logical and well implemented backend using Express's middleware control flow to architect an MVP pattern. Routers created for each page; requests from the entry point are passed through the prior middleware functions of app.js towards these.
@@ -64,7 +64,7 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### File uploads are handled using local storage to hold them, and retrieval data is stored in the database.
 * ##### A web-socket based chat system has been designed and implemented using consistent message data between the back and frontend, involving an initial handshake procedure upon connection. A queue and client storage in the form of arrays, is used and maintained. Offline messages are also handled, as all messages are inserted into the chat database.
 
-### <u>DATABASE - A/B
+### <u>DATABASE - A
 
 * ##### Coherent and logically designed SQLite database structure of 6 tables. A separate module file is used as a means of maintaining table organisation, reducing imports, and allowing straightforward modification of its structure. 
 * ##### Well-versed understanding of optimal table structure/restraints for the job. Restraints such as unique, primary and foreign keys are used, whilst ensuring no redundant columns exist between tables. A core column shared between most tables is 'user_id' which allows for a straightforward lookup when many-to-one relations are unavailable between tables. 
@@ -74,18 +74,18 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### During occurrences of complex/branching simultaneous SQL queries, synchronous modules 'async' and 'promises' are used to prevent busy SQL errors, and to reduce the complexity of callback process that would be required.
 
 
-### <u>DYNAMIC PAGES - B
+### <u>DYNAMIC PAGES - A
 
 ##### <u>Client-side loading:
-* ######  Dynamic page content is performed through Ajax requests. Request data is used to invoke data retrieval from the server, using SQL to either send JSON data or file URLs. The client-side uses this to fill page contents as necessary. 
-* ###### The above is seen during loading of all Audio and Image files; this has been made relatively inexpensive such that we are only required to pass the image URLs and audio variables needed to generate the corresponding sound, as opposed to sending whole files. 
+* #####  Dynamic page content is performed through Ajax requests. Request data is used to invoke data retrieval from the server, using SQL to either send JSON data or file URLs. The client-side uses this to fill page contents as necessary. 
+* ##### The above is seen during loading of all Audio and Image files; this has been made relatively inexpensive such that we are only required to pass the image URLs and audio variables needed to generate the corresponding sound, as opposed to sending whole files. 
 
 
 ##### <u>Server-side loading: 
 * ##### Server side rendering is performed using EJS templates, due to its simplicity & resemblance to html, and its compatibility ExpressJS. This has been performed to the main content on the server.
-* ###### User profile chat history is rendered on the server side, whilst any new messages after viewing a profile is sent via websockets and is client-side loaded into the chat.
-* ###### Image and audio content loading to fill the main page content, and new content requested on scrolling down
-* ###### All profile page information is rendered from the server upon the GET request.
+* ##### User profile chat history is rendered on the server side, whilst any new messages after viewing a profile is sent via websockets and is client-side loaded into the chat.
+* ##### All profile page information, such as the profile image and description, is rendered from the server upon the GET request.
+* ##### Image and audio content loading to fill the main page content, and new content requested on scrolling down
 
 Due to our website being a visual/auditory experience, we chose to forgo accessibility features as they were not suitable for our website's intended purpose.
 
