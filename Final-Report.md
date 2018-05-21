@@ -77,15 +77,15 @@ Our website is a social procedurally generated music platform that allows users 
 ### <u>DYNAMIC PAGES - B
 
 ##### <u>Client-side loading:
-     * ######  Dynamic page content is performed through Ajax requests. Request data is used to invoke data retrieval from the server, using SQL to either send JSON data or file URLs. The client-side uses this to fill page contents as necessary. 
-     * ###### The above is seen during loading of all Audio and Image files; this has been made relatively inexpensive such that we are only required to pass the image URLs and audio variables needed to generate the corresponding sound, as opposed to sending whole files. 
+* ######  Dynamic page content is performed through Ajax requests. Request data is used to invoke data retrieval from the server, using SQL to either send JSON data or file URLs. The client-side uses this to fill page contents as necessary. 
+* ###### The above is seen during loading of all Audio and Image files; this has been made relatively inexpensive such that we are only required to pass the image URLs and audio variables needed to generate the corresponding sound, as opposed to sending whole files. 
 
 
 ##### <u>Server-side loading: 
 * ##### Server side rendering is performed using EJS templates, due to its simplicity & resemblance to html, and its compatibility ExpressJS. This has been performed to the main content on the server.
-    * ###### User profile chat history is rendered on the server side, whilst any new messages after viewing a profile is sent via websockets and is client-side loaded into the chat.
-    * ###### Image and audio content loading to fill the main page content, and new content requested on scrolling down
-    * ###### All profile page information is rendered from the server upon the GET request.
+* ###### User profile chat history is rendered on the server side, whilst any new messages after viewing a profile is sent via websockets and is client-side loaded into the chat.
+* ###### Image and audio content loading to fill the main page content, and new content requested on scrolling down
+* ###### All profile page information is rendered from the server upon the GET request.
 
 Due to our website being a visual/auditory experience, we chose to forgo accessibility features as they were not suitable for our website's intended purpose.
 
