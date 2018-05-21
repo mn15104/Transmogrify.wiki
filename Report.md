@@ -39,16 +39,18 @@ Our website is a social procedurally generated music platform that allows users 
 * ##### Using Ajax to send data e.g forms, image uploads, and data retrieval from server to fill page content (myprofile.js)
 * ##### Currently in progress RTC webcam-streaming set up
 * ##### Using JS to do extensive image processing using the canvas element on the uploaded images to extract set of unique features (create.js)
-* ##### Using JS to write a custom music creation algorithm used with the package WebAudioFont (Currently very WIP!) (create.js)
+* ##### Using JS to write a custom music creation algorithm used with the package WebAudioFont. It creates an 8 note motif based on the symmetry and mood/colour of the image, which is played over an increasingly complex chord progression which is defined by the colour of the image (create.js)
 
-### <u>PNG - B
+### <u>PNG - A 
 * ##### Extensive use of image processing using accurate pixel by pixel techniques to gain in depth colour information
-* ##### Plan to use convolution techniques to allow more sophisticated edge detection from images
+* ##### Scaling images down to reduce computation time
+* ##### Creative methods of colour binning to detect image symmetry
 * ##### Use of in built filters to display images to users
 
-### <u>SVG - X
-
-* ##### Have used inkscape and have intermediate understanding of tools used, but needs more work to find suitable places for SVG images in the website (logo, conversion animations, more custom backgrounds)
+### <u>SVG - A
+* ##### Have used inkscape to design an number of images notably the logo seen at the top of our website
+* ##### Used a variety of grouping, transform, gradient fillers, mesh tools, object to path conversions, opacity gradients, use of multiple layering, bezier and shape tools and the use of union/difference to combine paths.
+* ##### Originally used the open source SVG information directly in the html document so that animation could alter the specific information in the vector image (seen in the images folder), although this was later removed when the stlye of the website changed
 
 ### <u>SERVER - B
 
